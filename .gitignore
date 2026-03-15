@@ -1,0 +1,23 @@
+# build folder
+build/
+
+# cmake generated
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# binaries
+*.exe
+*.out
+*.o
+*.a
+*.so
+*.dll
+
+# IDE
+.vscode/
+.idea/
+
+# mac
+.DS_Store
